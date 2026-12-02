@@ -8,5 +8,6 @@ gem 'base64'
 gem 'bigdecimal'
 
 group :jekyll_plugins do
+  gem 'jekyll-github-metadata'
   gem 'jekyll-titles-from-headings'
 end
