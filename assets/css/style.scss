@@ -1,9 +1,9 @@
 ---
 ---
 
-@import 'jekyll-theme-cayman';
+@use 'jekyll-theme-cayman' as theme;
 
-@include small {
+@include theme.small {
   .site-footer-credits {
     display: inline-block;
   }
